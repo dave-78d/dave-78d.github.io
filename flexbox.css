@@ -1,0 +1,11 @@
+#flexRow {
+    display: flex;
+    gap: 20px
+}
+
+#search_row {
+    display: flex;
+    gap: 20px;
+    height: 40px;
+    
+}
